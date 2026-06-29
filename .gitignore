@@ -1,0 +1,11 @@
+# MicroPython / tooling
+__pycache__/
+*.pyc
+
+# Local editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Microdot is fetched onto the Pico by scripts/deploy.sh --install
+lib/

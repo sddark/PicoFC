@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>PicoFC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="brand">PicoFC</span>
+    <span id="status" class="status disconnected">connecting…</span>
+  </header>
+
+  <main>
+    <div class="stick-wrap">
+      <canvas id="left" class="stick" width="300" height="300"></canvas>
+      <div class="labels">
+        <span>Throttle <b id="v-throttle">0.00</b></span>
+        <span>Rudder <b id="v-rudder">0.00</b></span>
+      </div>
+    </div>
+
+    <div class="stick-wrap">
+      <canvas id="right" class="stick" width="300" height="300"></canvas>
+      <div class="labels">
+        <span>Elevator <b id="v-elevator">0.00</b></span>
+        <span>Aileron <b id="v-aileron">0.00</b></span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="imu">round-trip <b id="rtt">–</b> ms</div>
+    <div id="imu" class="imu hidden">IMU pitch <b id="v-pitch">0</b>° roll <b id="v-roll">0</b>°</div>
+    <div class="hint">Left: throttle holds, rudder springs · Right: springs to center</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
